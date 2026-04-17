@@ -1,0 +1,17 @@
+h1 {
+    color: blue;
+}
+
+#parrafo-unico {
+    color: blueviolet;
+}
+
+.parrafos {
+    color: yellow;
+}
+
+p {
+    color: red;
+    background-color: blue;
+}
+

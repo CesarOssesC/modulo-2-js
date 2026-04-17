@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: black;
+    padding: 100px 0;
+}
+
+h1 {
+    color: aliceblue;
+    text-align: center;
+}
+
+.sobre-mi {
+    background-color: darkgrey;
+    padding: 20px 30px;
+}
+
+.titulo-sobre-mi {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.aprendizaje {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.animales-favoritos {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+
+

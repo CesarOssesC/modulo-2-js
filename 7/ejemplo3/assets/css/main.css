@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aquamarine;
+}
+
+div {
+    font-size: 2em;
+}
+
+h1 {
+    color: #0000ff;
+    /* background-color: cadetblue; */
+    /* esto es un comentario */
+    font-family: 'Open Sans', sans-serif;
+    font-size: 2rem;
+    font-weight: lighter;
+    font-style: italic;
+    text-align: center;
+}
+
+
+

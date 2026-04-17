@@ -1,0 +1,25 @@
+h1 {
+    color: green;
+    background-color: black;
+    font-size: 75px;
+}
+
+p {
+    color: red;
+    background-color: blue;
+    font-size: 50px;
+}
+
+.parrafo-header {
+    color: yellow;
+    background-color: blueviolet;
+}
+
+.principal {
+    border: 10px solid black;
+}
+
+#parrafo-unico {
+    color: deepskyblue;
+    background-color: coral;
+}
